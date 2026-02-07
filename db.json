@@ -1,0 +1,14 @@
+{
+  "todos": [
+    {
+      "id": "2",
+      "title": "Build a React App",
+      "completed": false
+    },
+    {
+      "id": "4542",
+      "title": "Master in Next.js",
+      "completed": true
+    }
+  ]
+}
